@@ -1,0 +1,6 @@
+@WD_HK_TrackingSystem_HostAddress = http://localhost:5278
+
+GET {{WD_HK_TrackingSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
